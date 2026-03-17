@@ -2,52 +2,126 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <title>Мій Магазин Продуктів</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Cafe — Головна</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
-        <h1>🛒 FreshMarket</h1>
+        <div class="logo"> Fresh Cafe</div>
         <nav>
             <ul>
                 <li><a href="index.html">Головна</a></li>
                 <li><a href="#catalog">Каталог</a></li>
-                <li><a href="#contacts">Контакти</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+                <li class="auth-buttons">
+                    <a href="login.html" class="btn-login">Sign in / Log in</a>
+                    <a href="admin.html" class="btn-admin">Admin Panel</a>
+                </li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section id="catalog">
-            <h2>Наші товари</h2>
+        <section class="hero">
+            <h1>Fresh Cafe</h1>
+            <p>Авторські коктейлі, чаї </p>
+            <a href="#catalog" class="btn-main">Відкрити меню</a>
+        </section>
+
+        <section id="catalog" class="container">
+            <h2> Каталог</h2>
             <div class="product-grid">
+                
                 <div class="product-card">
-                    <img src="https://via.placeholder.com/150" alt="Яблука">
-                    <h3>Яблука Гала</h3>
-                    <p>Ціна: 25 грн / кг</p>
-                    <button>В кошик</button>
+                    <img src="https://images.unsplash.com/c16c4c7d1b?w=400" alt="Мохіто">
+                    <h3>Мохіто Класичний</h3>
+                    <p class="price">95 грн</p>
+                    <a href="product-details.html" class="btn-details">Детальніше</a>
                 </div>
 
                 <div class="product-card">
-                    <img src="https://via.placeholder.com/150" alt="Молоко">
-                    <h3>Молоко 2.5%</h3>
-                    <p>Ціна: 38 грн / шт</p>
-                    <button>В кошик</button>
+                    <img src="https://images.unsplash.cdb5ec540c8?w=400" alt="Піна Колада">
+                    <h3>Піна Колада</h3>
+                    <p class="price">120 грн</p>
+                    <a href="product-details.html" class="btn-details">Детальніше</a>
                 </div>
 
                 <div class="product-card">
-                    <img src="https://via.placeholder.com/150" alt="Хліб">
-                    <h3>Хліб Житній</h3>
-                    <p>Ціна: 18 грн / шт</p>
-                    <button>В кошик</button>
+                    <img src="https://images.unsplash.com/photoc6f87?w=400" alt="Маргарита">
+                    <h3>Маргарита</h3>
+                    <p class="price">110 грн</p>
+                    <a href="product-details.html" class="btn-details">Детальніше</a>
                 </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsp334845a?w=400" alt="Космополітен">
+                    <h3>Космополітен</h3>
+                    <p class="price">105 грн</p>
+                    <a href="product-details.html" class="btn-details">Детальніше</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo9f?w=400" alt="Лате">
+                    <h3>Лате </h3>
+                    <p class="price">90 грн</p>
+                    <a href="product-details.html" class="btn-details">Детальніше</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://www.google.com/imgres?q=%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D0%BE%C2%A0&imgurl=https%3A%2F%2Fcoffe-spb.ru%2Fimg%2Fcms%2Famericano.jpg&imgrefurl=https%3A%2F%2Fcoffe-spb.ru%2Fcontent%2F76-kofe-amerikano&docid=kmnpRdMxwHRpaM&tbnid=r45mZgd4K8vkWM&vet=12ahUKEwj5sqvy8qaTAxVbCBAIHe7APAQQnPAOegQIGhAB..i&w=569&h=418&hcb=2&ved=2ahUKEwj5sqvy8qaTAxVbCBAIHe7APAQQnPAOegQIGhAB
+                    " alt="Американо">
+                    <h3>Американо Класик</h3>
+                    <p class="price">60 грн</p>
+                    <a href="product-details.html" class="btn-details">Детальніше</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://www.google.com/imgres?q=%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D0%BE%20%D0%B7%20%D0%BC%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BC&imgurl=http%3A%2F%2Floft-persh.com.ua%2Fwp-content%2Fuploads%2F2018%2F10%2FAmerikano_s_molokom.png&imgrefurl=http%3A%2F%2Floft-persh.com.ua%2Fproduct%2Famerikano-z-molokom%2F&docid=yzKysceQBi-5PM&tbnid=RokjAfgOZgj6jM&vet=12ahUKEwji37u08KaTAxW-VfEDHXUJGAUQnPAOegQIHxAB..i&w=513&h=513&hcb=2&ved=2ahUKEwji37u08KaTAxW-VfEDHXUJGAUQnPAOegQIHxAB" alt="Американо з молоком">
+                    <h3>Американо з молоком</h3>
+                    <p class="price">80 грн</p>
+                    <a href="product-details.html" class="btn-details">Детальніше</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https:2442330796-7d00f8821188?w=400" alt="Капучино">
+                    <h3>Капучино XL</h3>
+                    <p class="price">75 грн</p>
+                    <a href="product-details.html" class="btn-details">Детальніше</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://www.google.com/imgres?q=tcghtcj&imgurl=https%3A%2F%2Fimages.prom.ua%2F6343882907_w%24%257Bwidth%257D_h%24%257Bheight%257D_yak-prigotuvati-espreso.jpg&imgrefurl=https%3A%2F%2Fknbk.in.ua%2Fua%2Fa504598-kak-prigotovit-espresso.html%3Fsrsltid%3DAfmBOopjfAGWl-_eJDQxJTzp1RUdS80tx5YspmhLuAOMQNW_jQo6X2mD&docid=wtoToi9-k7VssM&tbnid=BNvSDYeHvcPtkM&vet=12ahUKEwjFgIS186aTAxVCIRAIHXWrHFMQnPAOegQIJhAB..i&w=800&h=644&hcb=2&ved=2ahUKEwjFgIS186aTAxVCIRAIHXWrHFMQnPAOegQIJhAB" alt="Еспресо">
+                    <h3>Еспресо Допіо</h3>
+                    <p class="price">45 грн</p>
+                    <a href="product-details.html" class="btn-details">Детальніше</a>
+                </div>
+
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/pb22637e12?w=400" alt="Чай Обліпиха">
+                    <h3>Обліпиховий чай</h3>
+                    <p class="price">85 грн</p>
+                    <a href="product-details.html" class="btn-details">Детальніше</a>
+                </div>
+
+                
+
+                <div class="product-card">
+                    <img src="https://image92768241-dec231879fc3?w=400" alt="Марокканський чай">
+                    <h3>Марокканський з м'ятою</h3>
+                    <p class="price">90 грн</p>
+                    <a href="product-details.html" class="btn-details">Детальніше</a>
+                </div>
+
+                
+
             </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 Магазин Продуктів. Всі права захищені.</p>
+        <p>&copy; 2026 Fresh Cafe.</p>
     </footer>
 
 </body>
